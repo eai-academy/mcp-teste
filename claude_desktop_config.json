@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "crm": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "C:\\Users\\eamav\\OneDrive\\Documentos\\Projetos Python\\mcp-teste\\crm.py",
+        "run",
+        "crm.py"
+      ]
+    }
+  }
+}
